@@ -1,0 +1,18 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.11.0
+2 info using node@v25.8.1
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\F1 Database Project\f1-frontend\.npmrc
+5 silly config load:file:C:\Users\abc\.npmrc
+6 silly config load:file:C:\Users\abc\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm test --watchAll=false --passWithNoTests
+8 verbose argv "test" "--" "--watchAll=false" "--passWithNoTests"
+9 verbose logfile logs-max:10 dir:D:\F1 Database Project\f1-frontend\npm-cache\_logs\2026-03-31T16_49_23_632Z-
+10 verbose logfile D:\F1 Database Project\f1-frontend\npm-cache\_logs\2026-03-31T16_49_23_632Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd D:\F1 Database Project\f1-frontend
+13 verbose os Windows_NT 10.0.26100
+14 verbose node v25.8.1
+15 verbose npm  v11.11.0
+16 verbose exit 0
+17 info ok

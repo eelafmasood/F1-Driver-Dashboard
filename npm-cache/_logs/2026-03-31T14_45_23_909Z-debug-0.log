@@ -1,0 +1,202 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.11.0
+2 info using node@v25.8.1
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\F1 Database Project\f1-frontend\.npmrc
+5 silly config load:file:C:\Users\abc\.npmrc
+6 silly config load:file:C:\Users\abc\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install @testing-library/dom@^10.4.0 @testing-library/jest-dom@^6.6.3 @testing-library/react@^16.1.0 @testing-library/user-event@^13.2.1 web-vitals@^2.1.0
+8 verbose argv "install" "--no-audit" "--save" "@testing-library/dom@^10.4.0" "@testing-library/jest-dom@^6.6.3" "@testing-library/react@^16.1.0" "@testing-library/user-event@^13.2.1" "web-vitals@^2.1.0"
+9 verbose logfile logs-max:10 dir:D:\F1 Database Project\npm-cache\_logs\2026-03-31T14_45_23_909Z-
+10 verbose logfile D:\F1 Database Project\npm-cache\_logs\2026-03-31T14_45_23_909Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest @testing-library/dom@^10.4.0
+15 silly packumentCache full:https://registry.npmjs.org/@testing-library%2fdom cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@testing-library%2fdom 755ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@testing-library%2fdom set size:undefined disposed:false
+18 silly fetch manifest @testing-library/jest-dom@^6.6.3
+19 silly packumentCache full:https://registry.npmjs.org/@testing-library%2fjest-dom cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@testing-library%2fjest-dom 359ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/@testing-library%2fjest-dom set size:undefined disposed:false
+22 silly fetch manifest @testing-library/react@^16.1.0
+23 silly packumentCache full:https://registry.npmjs.org/@testing-library%2freact cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/@testing-library%2freact 138ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/@testing-library%2freact set size:undefined disposed:false
+26 silly fetch manifest @types/react@^18.0.0 || ^19.0.0
+27 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/@types%2freact 256ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+30 silly fetch manifest @types/react-dom@^18.0.0 || ^19.0.0
+31 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/@types%2freact-dom 167ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom set size:undefined disposed:false
+34 silly fetch manifest react@^19.2.4
+35 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+36 http cache https://registry.npmjs.org/react 83ms (cache hit)
+37 silly packumentCache full:https://registry.npmjs.org/react set size:6573158 disposed:false
+38 silly fetch manifest react-dom@^19.2.4
+39 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+40 http cache https://registry.npmjs.org/react-dom 51ms (cache hit)
+41 silly packumentCache full:https://registry.npmjs.org/react-dom set size:8735853 disposed:false
+42 silly fetch manifest @testing-library/user-event@^13.2.1
+43 silly packumentCache full:https://registry.npmjs.org/@testing-library%2fuser-event cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/@testing-library%2fuser-event 1044ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/@testing-library%2fuser-event set size:undefined disposed:false
+46 silly fetch manifest web-vitals@^2.1.0
+47 silly packumentCache full:https://registry.npmjs.org/web-vitals cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/web-vitals 167ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/web-vitals set size:undefined disposed:false
+50 silly placeDep ROOT @testing-library/dom@10.4.1 OK for: f1-frontend@0.1.0 want: ^10.4.0
+51 silly placeDep ROOT @testing-library/jest-dom@6.9.1 OK for: f1-frontend@0.1.0 want: ^6.6.3
+52 silly placeDep ROOT @testing-library/react@16.3.2 OK for: f1-frontend@0.1.0 want: ^16.1.0
+53 silly placeDep ROOT @testing-library/user-event@13.5.0 OK for: f1-frontend@0.1.0 want: ^13.2.1
+54 silly placeDep ROOT web-vitals@2.1.4 OK for: f1-frontend@0.1.0 want: ^2.1.0
+55 silly fetch manifest lz-string@^1.5.0
+56 silly packumentCache full:https://registry.npmjs.org/lz-string cache-miss
+57 silly fetch manifest aria-query@5.3.0
+58 silly packumentCache full:https://registry.npmjs.org/aria-query cache-miss
+59 silly fetch manifest @types/aria-query@^5.0.1
+60 silly packumentCache full:https://registry.npmjs.org/@types%2faria-query cache-miss
+61 silly fetch manifest dom-accessibility-api@^0.5.9
+62 silly packumentCache full:https://registry.npmjs.org/dom-accessibility-api cache-miss
+63 silly fetch manifest redent@^3.0.0
+64 silly packumentCache full:https://registry.npmjs.org/redent cache-miss
+65 silly fetch manifest css.escape@^1.5.1
+66 silly packumentCache full:https://registry.npmjs.org/css.escape cache-miss
+67 silly fetch manifest @adobe/css-tools@^4.4.0
+68 silly packumentCache full:https://registry.npmjs.org/@adobe%2fcss-tools cache-miss
+69 http cache https://registry.npmjs.org/aria-query 30ms (cache hit)
+70 silly packumentCache full:https://registry.npmjs.org/aria-query set size:98864 disposed:false
+71 silly fetch manifest dom-accessibility-api@^0.6.3
+72 silly packumentCache full:https://registry.npmjs.org/dom-accessibility-api cache-miss
+73 http fetch GET 200 https://registry.npmjs.org/lz-string 132ms (cache miss)
+74 silly packumentCache full:https://registry.npmjs.org/lz-string set size:undefined disposed:false
+75 http fetch GET 200 https://registry.npmjs.org/css.escape 216ms (cache miss)
+76 silly packumentCache full:https://registry.npmjs.org/css.escape set size:undefined disposed:false
+77 http fetch GET 200 https://registry.npmjs.org/@types%2faria-query 219ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/@types%2faria-query set size:undefined disposed:false
+79 http fetch GET 200 https://registry.npmjs.org/@adobe%2fcss-tools 416ms (cache miss)
+80 silly packumentCache full:https://registry.npmjs.org/@adobe%2fcss-tools set size:undefined disposed:false
+81 http fetch GET 200 https://registry.npmjs.org/redent 502ms (cache miss)
+82 silly packumentCache full:https://registry.npmjs.org/redent set size:undefined disposed:false
+83 http fetch GET 200 https://registry.npmjs.org/dom-accessibility-api 505ms (cache miss)
+84 silly packumentCache full:https://registry.npmjs.org/dom-accessibility-api set size:undefined disposed:false
+85 http fetch GET 200 https://registry.npmjs.org/dom-accessibility-api 519ms (cache miss)
+86 silly packumentCache full:https://registry.npmjs.org/dom-accessibility-api set size:undefined disposed:false
+87 silly placeDep ROOT @types/aria-query@5.0.4 OK for: @testing-library/dom@10.4.1 want: ^5.0.1
+88 silly placeDep node_modules/@testing-library/dom aria-query@5.3.0 OK for: @testing-library/dom@10.4.1 want: 5.3.0
+89 silly placeDep ROOT dom-accessibility-api@0.5.16 OK for: @testing-library/dom@10.4.1 want: ^0.5.9
+90 silly placeDep ROOT lz-string@1.5.0 OK for: @testing-library/dom@10.4.1 want: ^1.5.0
+91 silly fetch manifest dequal@^2.0.3
+92 silly packumentCache full:https://registry.npmjs.org/dequal cache-miss
+93 http fetch GET 200 https://registry.npmjs.org/dequal 74ms (cache miss)
+94 silly packumentCache full:https://registry.npmjs.org/dequal set size:undefined disposed:false
+95 silly placeDep ROOT @adobe/css-tools@4.4.4 OK for: @testing-library/jest-dom@6.9.1 want: ^4.4.0
+96 silly placeDep ROOT css.escape@1.5.1 OK for: @testing-library/jest-dom@6.9.1 want: ^1.5.1
+97 silly placeDep node_modules/@testing-library/jest-dom dom-accessibility-api@0.6.3 OK for: @testing-library/jest-dom@6.9.1 want: ^0.6.3
+98 silly placeDep ROOT redent@3.0.0 OK for: @testing-library/jest-dom@6.9.1 want: ^3.0.0
+99 silly fetch manifest indent-string@^4.0.0
+100 silly packumentCache full:https://registry.npmjs.org/indent-string cache-miss
+101 silly fetch manifest strip-indent@^3.0.0
+102 silly packumentCache full:https://registry.npmjs.org/strip-indent cache-miss
+103 http fetch GET 200 https://registry.npmjs.org/indent-string 114ms (cache miss)
+104 silly packumentCache full:https://registry.npmjs.org/indent-string set size:undefined disposed:false
+105 http fetch GET 200 https://registry.npmjs.org/strip-indent 356ms (cache miss)
+106 silly packumentCache full:https://registry.npmjs.org/strip-indent set size:undefined disposed:false
+107 silly placeDep ROOT indent-string@4.0.0 OK for: redent@3.0.0 want: ^4.0.0
+108 silly placeDep ROOT strip-indent@3.0.0 OK for: redent@3.0.0 want: ^3.0.0
+109 silly fetch manifest min-indent@^1.0.0
+110 silly packumentCache full:https://registry.npmjs.org/min-indent cache-miss
+111 http fetch GET 200 https://registry.npmjs.org/min-indent 426ms (cache miss)
+112 silly packumentCache full:https://registry.npmjs.org/min-indent set size:undefined disposed:false
+113 silly placeDep ROOT min-indent@1.0.1 OK for: strip-indent@3.0.0 want: ^1.0.0
+114 silly placeDep ROOT dequal@2.0.3 OK for: aria-query@5.3.0 want: ^2.0.3
+115 silly reify mark retired [
+115 silly reify   'D:\\F1 Database Project\\f1-frontend\\node_modules\\tailwindcss\\node_modules\\yaml',
+115 silly reify   'D:\\F1 Database Project\\f1-frontend\\node_modules\\tailwindcss\\node_modules\\.bin\\yaml',
+115 silly reify   'D:\\F1 Database Project\\f1-frontend\\node_modules\\tailwindcss\\node_modules\\.bin\\yaml.cmd',
+115 silly reify   'D:\\F1 Database Project\\f1-frontend\\node_modules\\tailwindcss\\node_modules\\.bin\\yaml.ps1'
+115 silly reify ]
+116 silly reify moves {
+116 silly reify   'D:\\F1 Database Project\\f1-frontend\\node_modules\\tailwindcss\\node_modules\\yaml': 'D:\\F1 Database Project\\f1-frontend\\node_modules\\tailwindcss\\node_modules\\.yaml-jGBe6dGE',
+116 silly reify   'D:\\F1 Database Project\\f1-frontend\\node_modules\\tailwindcss\\node_modules\\.bin\\yaml': 'D:\\F1 Database Project\\f1-frontend\\node_modules\\tailwindcss\\node_modules\\.bin\\.yaml-fDV70DJS',
+116 silly reify   'D:\\F1 Database Project\\f1-frontend\\node_modules\\tailwindcss\\node_modules\\.bin\\yaml.cmd': 'D:\\F1 Database Project\\f1-frontend\\node_modules\\tailwindcss\\node_modules\\.bin\\.yaml.cmd-MD7yoOiv',
+116 silly reify   'D:\\F1 Database Project\\f1-frontend\\node_modules\\tailwindcss\\node_modules\\.bin\\yaml.ps1': 'D:\\F1 Database Project\\f1-frontend\\node_modules\\tailwindcss\\node_modules\\.bin\\.yaml.ps1-rHmAo4xL'
+116 silly reify }
+117 http cache dequal@https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz 0ms (cache hit)
+118 http cache @adobe/css-tools@https://registry.npmjs.org/@adobe/css-tools/-/css-tools-4.4.4.tgz 0ms (cache hit)
+119 http cache min-indent@https://registry.npmjs.org/min-indent/-/min-indent-1.0.1.tgz 0ms (cache hit)
+120 http cache @types/aria-query@https://registry.npmjs.org/@types/aria-query/-/aria-query-5.0.4.tgz 0ms (cache hit)
+121 http cache strip-indent@https://registry.npmjs.org/strip-indent/-/strip-indent-3.0.0.tgz 0ms (cache hit)
+122 http cache indent-string@https://registry.npmjs.org/indent-string/-/indent-string-4.0.0.tgz 0ms (cache hit)
+123 http cache @testing-library/user-event@https://registry.npmjs.org/@testing-library/user-event/-/user-event-13.5.0.tgz 0ms (cache hit)
+124 http cache redent@https://registry.npmjs.org/redent/-/redent-3.0.0.tgz 0ms (cache hit)
+125 http cache css.escape@https://registry.npmjs.org/css.escape/-/css.escape-1.5.1.tgz 0ms (cache hit)
+126 http cache lz-string@https://registry.npmjs.org/lz-string/-/lz-string-1.5.0.tgz 0ms (cache hit)
+127 http cache aria-query@https://registry.npmjs.org/aria-query/-/aria-query-5.3.0.tgz 0ms (cache hit)
+128 http cache dom-accessibility-api@https://registry.npmjs.org/dom-accessibility-api/-/dom-accessibility-api-0.6.3.tgz 0ms (cache hit)
+129 http cache dom-accessibility-api@https://registry.npmjs.org/dom-accessibility-api/-/dom-accessibility-api-0.5.16.tgz 0ms (cache hit)
+130 http cache web-vitals@https://registry.npmjs.org/web-vitals/-/web-vitals-2.1.4.tgz 0ms (cache hit)
+131 http cache @testing-library/react@https://registry.npmjs.org/@testing-library/react/-/react-16.3.2.tgz 0ms (cache hit)
+132 http cache @testing-library/jest-dom@https://registry.npmjs.org/@testing-library/jest-dom/-/jest-dom-6.9.1.tgz 0ms (cache hit)
+133 http cache @testing-library/dom@https://registry.npmjs.org/@testing-library/dom/-/dom-10.4.1.tgz 0ms (cache hit)
+134 silly tarball no local data for @adobe/css-tools@https://registry.npmjs.org/@adobe/css-tools/-/css-tools-4.4.4.tgz. Extracting by manifest.
+135 silly tarball no local data for strip-indent@https://registry.npmjs.org/strip-indent/-/strip-indent-3.0.0.tgz. Extracting by manifest.
+136 silly tarball no local data for dequal@https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz. Extracting by manifest.
+137 silly tarball no local data for indent-string@https://registry.npmjs.org/indent-string/-/indent-string-4.0.0.tgz. Extracting by manifest.
+138 silly tarball no local data for @types/aria-query@https://registry.npmjs.org/@types/aria-query/-/aria-query-5.0.4.tgz. Extracting by manifest.
+139 silly tarball no local data for min-indent@https://registry.npmjs.org/min-indent/-/min-indent-1.0.1.tgz. Extracting by manifest.
+140 silly tarball no local data for lz-string@https://registry.npmjs.org/lz-string/-/lz-string-1.5.0.tgz. Extracting by manifest.
+141 silly tarball no local data for redent@https://registry.npmjs.org/redent/-/redent-3.0.0.tgz. Extracting by manifest.
+142 silly tarball no local data for @testing-library/user-event@https://registry.npmjs.org/@testing-library/user-event/-/user-event-13.5.0.tgz. Extracting by manifest.
+143 silly tarball no local data for css.escape@https://registry.npmjs.org/css.escape/-/css.escape-1.5.1.tgz. Extracting by manifest.
+144 silly tarball no local data for dom-accessibility-api@https://registry.npmjs.org/dom-accessibility-api/-/dom-accessibility-api-0.6.3.tgz. Extracting by manifest.
+145 silly tarball no local data for aria-query@https://registry.npmjs.org/aria-query/-/aria-query-5.3.0.tgz. Extracting by manifest.
+146 silly tarball no local data for dom-accessibility-api@https://registry.npmjs.org/dom-accessibility-api/-/dom-accessibility-api-0.5.16.tgz. Extracting by manifest.
+147 silly tarball no local data for @testing-library/jest-dom@https://registry.npmjs.org/@testing-library/jest-dom/-/jest-dom-6.9.1.tgz. Extracting by manifest.
+148 silly tarball no local data for web-vitals@https://registry.npmjs.org/web-vitals/-/web-vitals-2.1.4.tgz. Extracting by manifest.
+149 silly tarball no local data for @testing-library/react@https://registry.npmjs.org/@testing-library/react/-/react-16.3.2.tgz. Extracting by manifest.
+150 silly tarball no local data for @testing-library/dom@https://registry.npmjs.org/@testing-library/dom/-/dom-10.4.1.tgz. Extracting by manifest.
+151 http fetch GET 200 https://registry.npmjs.org/indent-string/-/indent-string-4.0.0.tgz 168ms (cache miss)
+152 http fetch GET 200 https://registry.npmjs.org/min-indent/-/min-indent-1.0.1.tgz 172ms (cache miss)
+153 http fetch GET 200 https://registry.npmjs.org/strip-indent/-/strip-indent-3.0.0.tgz 184ms (cache miss)
+154 http fetch GET 200 https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz 225ms (cache miss)
+155 http fetch GET 200 https://registry.npmjs.org/lz-string/-/lz-string-1.5.0.tgz 285ms (cache miss)
+156 http fetch GET 200 https://registry.npmjs.org/redent/-/redent-3.0.0.tgz 306ms (cache miss)
+157 http fetch GET 200 https://registry.npmjs.org/css.escape/-/css.escape-1.5.1.tgz 321ms (cache miss)
+158 http fetch GET 200 https://registry.npmjs.org/@testing-library/react/-/react-16.3.2.tgz 354ms (cache miss)
+159 http fetch GET 200 https://registry.npmjs.org/@types/aria-query/-/aria-query-5.0.4.tgz 439ms (cache miss)
+160 http fetch GET 200 https://registry.npmjs.org/@adobe/css-tools/-/css-tools-4.4.4.tgz 537ms (cache miss)
+161 http fetch GET 200 https://registry.npmjs.org/@testing-library/dom/-/dom-10.4.1.tgz 623ms (cache miss)
+162 http fetch GET 200 https://registry.npmjs.org/dom-accessibility-api/-/dom-accessibility-api-0.5.16.tgz 647ms (cache miss)
+163 http fetch GET 200 https://registry.npmjs.org/dom-accessibility-api/-/dom-accessibility-api-0.6.3.tgz 663ms (cache miss)
+164 http fetch GET 200 https://registry.npmjs.org/web-vitals/-/web-vitals-2.1.4.tgz 737ms (cache miss)
+165 http fetch GET 200 https://registry.npmjs.org/@testing-library/jest-dom/-/jest-dom-6.9.1.tgz 752ms (cache miss)
+166 http fetch GET 200 https://registry.npmjs.org/@testing-library/user-event/-/user-event-13.5.0.tgz 950ms (cache miss)
+167 http fetch GET 200 https://registry.npmjs.org/aria-query/-/aria-query-5.3.0.tgz 1214ms (cache miss)
+168 silly ADD node_modules/dequal
+169 silly ADD node_modules/min-indent
+170 silly ADD node_modules/strip-indent
+171 silly ADD node_modules/indent-string
+172 silly ADD node_modules/redent
+173 silly ADD node_modules/css.escape
+174 silly ADD node_modules/@adobe/css-tools
+175 silly ADD node_modules/lz-string
+176 silly ADD node_modules/dom-accessibility-api
+177 silly ADD node_modules/@types/aria-query
+178 silly ADD node_modules/web-vitals
+179 silly ADD node_modules/@testing-library/user-event
+180 silly ADD node_modules/@testing-library/react
+181 silly ADD node_modules/@testing-library/jest-dom
+182 silly ADD node_modules/@testing-library/jest-dom/node_modules/dom-accessibility-api
+183 silly ADD node_modules/@testing-library/dom
+184 silly ADD node_modules/@testing-library/dom/node_modules/aria-query
+185 silly REMOVE node_modules/tailwindcss/node_modules/yaml
+186 verbose cwd D:\F1 Database Project\f1-frontend
+187 verbose os Windows_NT 10.0.26100
+188 verbose node v25.8.1
+189 verbose npm  v11.11.0
+190 verbose exit 0
+191 info ok

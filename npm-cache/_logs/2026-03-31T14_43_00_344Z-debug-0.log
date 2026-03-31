@@ -1,0 +1,187 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.11.0
+2 info using node@v25.8.1
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\F1 Database Project\.npmrc
+5 silly config load:file:C:\Users\abc\.npmrc
+6 silly config load:file:C:\Users\abc\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm exec create-react-app f1-frontend
+8 verbose argv "exec" "--" "create-react-app" "f1-frontend"
+9 verbose logfile logs-max:10 dir:D:\F1 Database Project\npm-cache\_logs\2026-03-31T14_43_00_344Z-
+10 verbose logfile D:\F1 Database Project\npm-cache\_logs\2026-03-31T14_43_00_344Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 http fetch GET 200 https://registry.npmjs.org/create-react-app 1340ms (cache revalidated)
+14 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+15 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+16 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules/create-react-app
+17 silly idealTree buildDeps
+18 silly fetch manifest create-react-app@5.1.0
+19 silly packumentCache full:https://registry.npmjs.org/create-react-app cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/create-react-app 362ms (cache revalidated)
+21 silly packumentCache full:https://registry.npmjs.org/create-react-app set size:253358 disposed:false
+22 silly placeDep ROOT create-react-app@5.1.0 REPLACE for:  want: 5.1.0
+23 silly reify moves {}
+24 silly audit bulk request {
+24 silly audit   'ansi-styles': [ '4.3.0' ],
+24 silly audit   'balanced-match': [ '1.0.2' ],
+24 silly audit   'block-stream': [ '0.0.9' ],
+24 silly audit   'brace-expansion': [ '1.1.13' ],
+24 silly audit   'buffer-from': [ '0.1.2' ],
+24 silly audit   builtins: [ '1.0.3' ],
+24 silly audit   chalk: [ '4.1.2' ],
+24 silly audit   'color-convert': [ '2.0.1' ],
+24 silly audit   'color-name': [ '1.1.4' ],
+24 silly audit   commander: [ '4.1.1' ],
+24 silly audit   'concat-map': [ '0.0.1' ],
+24 silly audit   'core-util-is': [ '1.0.3' ],
+24 silly audit   'cross-spawn': [ '7.0.6' ],
+24 silly audit   debug: [ '2.6.9' ],
+24 silly audit   duplexer2: [ '0.0.2' ],
+24 silly audit   envinfo: [ '7.21.0' ],
+24 silly audit   'fs-extra': [ '10.1.0' ],
+24 silly audit   'fs.realpath': [ '1.0.0' ],
+24 silly audit   fstream: [ '1.0.12' ],
+24 silly audit   'fstream-ignore': [ '1.0.5' ],
+24 silly audit   glob: [ '7.2.3' ],
+24 silly audit   'graceful-fs': [ '4.2.11' ],
+24 silly audit   'has-flag': [ '4.0.0' ],
+24 silly audit   hyperquest: [ '2.1.3' ],
+24 silly audit   inflight: [ '1.0.6' ],
+24 silly audit   inherits: [ '2.0.4' ],
+24 silly audit   isarray: [ '0.0.1', '1.0.0' ],
+24 silly audit   isexe: [ '2.0.0' ],
+24 silly audit   jsonfile: [ '6.2.0' ],
+24 silly audit   kleur: [ '3.0.3' ],
+24 silly audit   minimatch: [ '3.1.5' ],
+24 silly audit   minimist: [ '1.2.8' ],
+24 silly audit   mkdirp: [ '0.5.6' ],
+24 silly audit   ms: [ '2.0.0' ],
+24 silly audit   once: [ '1.4.0' ],
+24 silly audit   'path-is-absolute': [ '1.0.1' ],
+24 silly audit   'path-key': [ '3.1.1' ],
+24 silly audit   'process-nextick-args': [ '2.0.1' ],
+24 silly audit   prompts: [ '2.4.2' ],
+24 silly audit   'readable-stream': [ '1.1.14', '2.3.8', '1.0.34' ],
+24 silly audit   rimraf: [ '2.7.1' ],
+24 silly audit   'safe-buffer': [ '5.1.2' ],
+24 silly audit   semver: [ '7.7.4' ],
+24 silly audit   'shebang-command': [ '2.0.0' ],
+24 silly audit   'shebang-regex': [ '3.0.0' ],
+24 silly audit   sisteransi: [ '1.0.5' ],
+24 silly audit   string_decoder: [ '0.10.31', '1.1.1' ],
+24 silly audit   'supports-color': [ '7.2.0' ],
+24 silly audit   tar: [ '2.2.2' ],
+24 silly audit   'tar-pack': [ '3.4.1' ],
+24 silly audit   through2: [ '0.6.5' ],
+24 silly audit   tmp: [ '0.2.5' ],
+24 silly audit   'uid-number': [ '0.0.6' ],
+24 silly audit   universalify: [ '2.0.1' ],
+24 silly audit   'util-deprecate': [ '1.0.2' ],
+24 silly audit   'validate-npm-package-name': [ '3.0.0' ],
+24 silly audit   which: [ '2.0.2' ],
+24 silly audit   wrappy: [ '1.0.2' ],
+24 silly audit   xtend: [ '4.0.2' ],
+24 silly audit   'create-react-app': [ '5.1.0' ]
+24 silly audit }
+25 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 386ms
+26 silly audit report {
+26 silly audit report   tar: [
+26 silly audit report     {
+26 silly audit report       id: 1112659,
+26 silly audit report       url: 'https://github.com/advisories/GHSA-34x7-hfp2-rc4v',
+26 silly audit report       title: 'node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal',
+26 silly audit report       severity: 'high',
+26 silly audit report       vulnerable_versions: '<7.5.7',
+26 silly audit report       cwe: [Array],
+26 silly audit report       cvss: [Object]
+26 silly audit report     },
+26 silly audit report     {
+26 silly audit report       id: 1113300,
+26 silly audit report       url: 'https://github.com/advisories/GHSA-8qq5-rm4j-mr97',
+26 silly audit report       title: 'node-tar is Vulnerable to Arbitrary File Overwrite and Symlink Poisoning via Insufficient Path Sanitization',
+26 silly audit report       severity: 'high',
+26 silly audit report       vulnerable_versions: '<=7.5.2',
+26 silly audit report       cwe: [Array],
+26 silly audit report       cvss: [Object]
+26 silly audit report     },
+26 silly audit report     {
+26 silly audit report       id: 1113375,
+26 silly audit report       url: 'https://github.com/advisories/GHSA-83g3-92jg-28cx',
+26 silly audit report       title: 'Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction',
+26 silly audit report       severity: 'high',
+26 silly audit report       vulnerable_versions: '<7.5.8',
+26 silly audit report       cwe: [Array],
+26 silly audit report       cvss: [Object]
+26 silly audit report     },
+26 silly audit report     {
+26 silly audit report       id: 1114200,
+26 silly audit report       url: 'https://github.com/advisories/GHSA-qffp-2rhf-9h96',
+26 silly audit report       title: 'tar has Hardlink Path Traversal via Drive-Relative Linkpath',
+26 silly audit report       severity: 'high',
+26 silly audit report       vulnerable_versions: '<=7.5.9',
+26 silly audit report       cwe: [Array],
+26 silly audit report       cvss: [Object]
+26 silly audit report     },
+26 silly audit report     {
+26 silly audit report       id: 1114302,
+26 silly audit report       url: 'https://github.com/advisories/GHSA-9ppj-qmqm-q256',
+26 silly audit report       title: 'node-tar Symlink Path Traversal via Drive-Relative Linkpath',
+26 silly audit report       severity: 'high',
+26 silly audit report       vulnerable_versions: '<=7.5.10',
+26 silly audit report       cwe: [Array],
+26 silly audit report       cvss: [Object]
+26 silly audit report     },
+26 silly audit report     {
+26 silly audit report       id: 1114680,
+26 silly audit report       url: 'https://github.com/advisories/GHSA-r6q2-hw4h-h46w',
+26 silly audit report       title: 'Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS',
+26 silly audit report       severity: 'high',
+26 silly audit report       vulnerable_versions: '<=7.5.3',
+26 silly audit report       cwe: [Array],
+26 silly audit report       cvss: [Object]
+26 silly audit report     },
+26 silly audit report     {
+26 silly audit report       id: 1089685,
+26 silly audit report       url: 'https://github.com/advisories/GHSA-3jfq-g458-7qm9',
+26 silly audit report       title: 'Arbitrary File Creation/Overwrite due to insufficient absolute path sanitization',
+26 silly audit report       severity: 'high',
+26 silly audit report       vulnerable_versions: '<3.2.2',
+26 silly audit report       cwe: [Array],
+26 silly audit report       cvss: [Object]
+26 silly audit report     },
+26 silly audit report     {
+26 silly audit report       id: 1095117,
+26 silly audit report       url: 'https://github.com/advisories/GHSA-5955-9wpr-37jh',
+26 silly audit report       title: 'Arbitrary File Creation/Overwrite on Windows via insufficient relative path sanitization',
+26 silly audit report       severity: 'high',
+26 silly audit report       vulnerable_versions: '<4.4.18',
+26 silly audit report       cwe: [Array],
+26 silly audit report       cvss: [Object]
+26 silly audit report     },
+26 silly audit report     {
+26 silly audit report       id: 1097493,
+26 silly audit report       url: 'https://github.com/advisories/GHSA-f5x3-32g6-xq36',
+26 silly audit report       title: 'Denial of service while parsing a tar file due to lack of folders count validation',
+26 silly audit report       severity: 'moderate',
+26 silly audit report       vulnerable_versions: '<6.2.1',
+26 silly audit report       cwe: [Array],
+26 silly audit report       cvss: [Object]
+26 silly audit report     }
+26 silly audit report   ]
+26 silly audit report }
+27 silly packumentCache corgi:https://registry.npmjs.org/tar cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/tar 82ms (cache revalidated)
+29 silly packumentCache corgi:https://registry.npmjs.org/tar set size:199254 disposed:false
+30 silly packumentCache corgi:https://registry.npmjs.org/tar-pack cache-miss
+31 http fetch GET 200 https://registry.npmjs.org/tar-pack 415ms (cache revalidated)
+32 silly packumentCache corgi:https://registry.npmjs.org/tar-pack set size:9421 disposed:false
+33 silly packumentCache corgi:https://registry.npmjs.org/create-react-app cache-miss
+34 http cache https://registry.npmjs.org/create-react-app 27ms (cache hit)
+35 silly packumentCache corgi:https://registry.npmjs.org/create-react-app set size:137779 disposed:false
+36 verbose cwd D:\F1 Database Project
+37 verbose os Windows_NT 10.0.26100
+38 verbose node v25.8.1
+39 verbose npm  v11.11.0
+40 verbose exit 0
+41 info ok
